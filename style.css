@@ -1,0 +1,196 @@
+/* Variables de color */
+:root {
+    --color-primario: #FF6B6B;
+    --color-secundario: #4ECDC4;
+    --color-terciario: #FFE66D;
+    --color-cuarto: #95E1D3;
+    --color-quinto: #A8E6CF;
+    --color-texto: #2C3E50;
+    --color-claro: #FFFFFF;
+}
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100vh;
+}
+
+body {
+    font-family: "open sans", sans-serif;
+    color: var(--color-texto);
+    line-height: 1.4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Títulos */
+h1 {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0.4rem 0;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin: 0.3rem 0;
+    text-transform: uppercase;
+}
+
+.header i:hover{
+    transform: scale(1.02);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo de título centrado */
+.title {
+    text-align: center;
+    margin: 2rem 0;
+}
+.title.ppal{
+    border: #2C3E50 2px solid;
+    border-radius: 4rem;
+    padding: 1rem 0;
+    width: 100%;
+}
+
+/* Iconos de Material Icons */
+.material-icons {
+    font-size: 3rem;
+}
+
+/* Texto en mayúscula */
+p, span, div {
+    text-transform: uppercase;
+}
+
+/* Estilo específico para minúsculas */
+.lowercase {
+    text-transform: lowercase;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* Botones infantiles */
+.btn {
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: var(--color-claro);
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Botones redondos */
+.btn.round {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*header*/
+.header {
+
+    padding: 20px;
+    background-color: var(--color-primario);
+    color: var(--color-claro);
+}
+.header>* {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.usuario{
+    font-style: italic;
+}
+
+/* Media queries para dispositivos móviles */
+@media (max-width: 768px) {
+
+    .header h2 {
+        order: 1;
+        text-align: center;
+        margin: 0;
+    }
+
+}
+
+.niveles{
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+.niveles .nivel {
+    background-color: var(--color-secundario);
+    padding: 20px;
+    border-radius: 10px;
+    color: var(--color-claro);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.niveles .nivel:hover {
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nivel h1{
+    text-align: center;
+}
+
+.nivel i{
+    text-align: right;
+}
+.footer {
+    padding: 10px;
+    background-color: var(--color-primario);
+    color: var(--color-claro);
+    text-align: center;
+}
